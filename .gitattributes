@@ -1,3 +1,5 @@
 tests/*.txt linguist-language=Text
+obj/*.c-objdump linguist-language=c-objdump
 
 tests/*.txt linguist-detectable=true
+obj/*.c-objdump linguist-detectable=true
