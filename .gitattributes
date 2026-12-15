@@ -1,0 +1,3 @@
+tests/*.txt linguist-language=Text
+
+tests/*.txt linguist-detectable=true
